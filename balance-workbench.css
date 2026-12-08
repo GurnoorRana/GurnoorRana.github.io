@@ -1,4 +1,12 @@
 /* Styles for the approved native Google Sheets workbench only. */
+/* Keep navigation usable when text grows without changing the shared masthead elsewhere. */
+.workbench-page .top .wrap, .workbench-page .top nav {flex-wrap:wrap}
+.workbench-page .top nav {min-width:0;row-gap:0}
+.workbench-page .top nav a {min-height:44px;max-width:100%;overflow-wrap:anywhere}
+html:has(.workbench-page) {scroll-padding-top:var(--wb-masthead-height,max(90px,calc(7rem + 2px)))}
+@media(max-width:700px) {
+.workbench-page .top nav {column-gap:clamp(12px,2.5vw,24px)}
+}
 .wb-workbench {--bg:#f8f5ef;--paper:#fffdf8;--ink:#201e1b;--quiet:#5d5852;--line:#d8d1c6;--link:#986957;--accent:#a4301b;--green:#385b52;--display:Bricolage,'Segoe UI',sans-serif}
 .wb-workbench * {box-sizing:border-box}
 .wb-workbench {min-width:0;border-top:1px solid var(--line);color:var(--ink);font:16px/1.48 var(--sans)}
@@ -8,7 +16,10 @@
 .wb-workbench .wb-hero .wb-meta {color:var(--accent);font-weight:650}
 .wb-workbench .wb-level1, .wb-workbench .wb-level2, .wb-workbench .wb-level3, .wb-workbench .wb-level4, .wb-workbench p, .wb-workbench figure {margin:0}
 .wb-workbench .wb-level1, .wb-workbench .wb-level2, .wb-workbench .wb-branch strong {font-family:var(--display);font-weight:650;line-height:1.08;letter-spacing:-.035em}
-.wb-workbench .wb-level1 {font-size:clamp(2.1rem,4.3vw,3.75rem);margin:7px 0 8px}
+.wb-workbench .wb-level1 {font-size:clamp(2.1rem,4.3vw,3.75rem);margin:7px 0 8px;text-wrap:balance;overflow-wrap:anywhere}
+@media(max-width:700px) {
+.wb-workbench .wb-level1 {font-size:clamp(1.75rem,calc(1.55rem + 2.75vw),2.1rem)}
+}
 .wb-workbench .wb-intro {max-width:75ch;color:var(--quiet);font-size:1.04rem}
 .wb-workbench .wb-map {padding:18px 0 22px;border-top:1px solid var(--line)}
 .wb-workbench .wb-sectionline {display:flex;justify-content:space-between;align-items:baseline;gap:14px;margin-bottom:13px}
@@ -46,7 +57,7 @@
 .wb-workbench .wb-A {background:var(--accent)}
 .wb-workbench .wb-B {background:var(--green)}
 .wb-workbench .wb-bar-row strong {text-align:right;font-variant-numeric:tabular-nums}
-.wb-workbench .wb-axis {font-size:.73rem;padding-top:4px}
+.wb-workbench .wb-axis {font-size:.875rem;padding-top:4px}
 @media(max-width:860px) {
 .wb-workbench .wb-branch {display:block}
 .wb-workbench .wb-bookname {display:block;text-align:left}
@@ -74,15 +85,26 @@
 .wb-workbench .wb-live-cards {display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px 30px}
 .wb-workbench .wb-live-card {border-top:1px solid var(--line);padding-top:15px;min-width:0}
 .wb-workbench .wb-live-card .wb-live-book {font-size:.82rem;color:var(--accent);font-weight:650;margin:0 0 3px}
-.wb-workbench .wb-live-card .wb-level3 {font:500 clamp(1.3rem,2vw,1.7rem)/1.16 Georgia,serif;margin:0 0 10px}
+.wb-workbench .wb-detail-heading {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:16px;margin-bottom:6px}
+.wb-workbench .wb-live-card .wb-level3 {font:500 clamp(1.3rem,2vw,1.7rem)/1.16 Georgia,serif;margin:0}
 .wb-workbench .wb-live-card>p:last-child {font-size:.94rem;color:var(--quiet);margin:10px 0 0;max-width:62ch}
-.wb-workbench .wb-live-picture {padding:10px 12px;background:var(--paper);border:1px solid var(--line);max-width:100%;overflow-x:auto;display:flex;align-items:center;min-height:64px}
-.wb-workbench .wb-live-picture img {display:block;max-width:none;height:auto;width:auto;flex:none}
-.wb-workbench .wb-live-card:last-child .wb-live-picture img {max-width:100%;min-width:0}
+.wb-workbench .wb-live-picture {padding:10px 12px;background:var(--paper);border:1px solid var(--line);min-height:64px;display:flex;align-items:center}
+.wb-workbench .wb-live-picture img {display:block;max-width:100%;height:auto;width:auto;min-width:0}
+.wb-workbench :is(#workbench-sheets,#workbench-simulation,#workbench-behaviour,#workbench-bloom,#workbench-shotgun-bloom) {scroll-margin-top:16px}
+.wb-workbench .wb-simulation {border-top:1px solid var(--line);padding-top:15px;margin-bottom:22px}
+.wb-workbench .wb-simulation .wb-live-book {font-size:.82rem;color:var(--accent);font-weight:650;margin-bottom:3px}
+.wb-workbench .wb-simulation-heading {display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;column-gap:16px;margin-bottom:8px}
+.wb-workbench .wb-simulation .wb-level3 {font:500 clamp(1.35rem,2.15vw,1.95rem)/1.16 Georgia,serif;text-wrap:balance}
+.wb-workbench :is(.wb-behaviour-intro,.wb-bloom-intro,.wb-shotgun-intro) {max-width:74ch;color:var(--quiet);margin-bottom:12px}
+.wb-workbench .wb-simulation-frame {background:var(--paper);border:1px solid var(--line);padding:clamp(4px,1vw,10px)}
+.wb-workbench .wb-simulation-frame img {display:block;width:100%;height:auto}
+.wb-workbench .wb-simulation figcaption {margin-top:8px;font-size:.94rem;color:var(--quiet)}
+.wb-workbench :is(.wb-simulation-heading a,.wb-detail-link) {display:inline-flex;align-items:center;min-height:44px;color:var(--accent);font-size:.94rem;text-decoration:underline;text-underline-offset:3px}
+.wb-workbench :is(.wb-simulation-heading a,.wb-detail-link):hover {text-decoration-thickness:2px}
+.wb-workbench :is(.wb-simulation-heading a,.wb-detail-link):focus-visible {outline:2px solid currentColor;outline-offset:3px}
 @media(max-width:750px) {
 .wb-workbench .wb-live-cards {grid-template-columns:1fr}
 .wb-workbench .wb-live-picture {padding:6px}
-.wb-workbench .wb-live-card:last-child .wb-live-picture img {min-width:575px}
 .wb-workbench .wb-live-evidence {padding:18px 0}
 }
 .wb-workbench .wb-provenance{max-width:72ch;margin:.8rem 0 0;padding-top:.55rem;border-top:1px solid var(--line);font-size:.92rem;color:var(--quiet)}.wb-workbench .wb-provenance strong{color:var(--ink)}
