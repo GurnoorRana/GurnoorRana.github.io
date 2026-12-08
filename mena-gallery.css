@@ -20,6 +20,16 @@
 .mena-case-pair a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
 /* Match the 12v12 video's frame without trimming the screenshots. */
 .mena-case-pair img{display:block;width:100%;height:auto;aspect-ratio:1248 / 576;object-fit:contain;background:var(--wash)}
+/* Use the full player-height frame. Only the aerial preview is cropped to match it. */
+#virlok .mena-case-pair img{aspect-ratio:auto;background:none}
+#virlok .mena-case-pair figure:first-child img{aspect-ratio:1907 / 1077;object-fit:cover}
 .mena-case-pair figcaption{margin:.5rem 0 0;color:var(--sub);font:400 .88rem/1.45 var(--sans)}
 .mena-case-pair figcaption strong{color:var(--fg)}
+.mena-domination-notes{margin-block-start:1rem}
+.mena-domination-notes p{margin:0}
 
+#rollout .mena-rollout-story{display:flex;align-items:flex-start;flex-wrap:wrap;gap:1.25rem}
+#rollout .mena-rollout-copy{flex:1 1 17rem;min-width:0}
+#rollout .mena-rollout-map{display:block;width:min(100%,14rem);height:auto;flex:0 1 14rem}
+#rollout .mena-feature-label{margin:.85rem 0 .35rem;font-size:.88rem;color:var(--sub)}
+#rollout .mena-feature-list{display:grid;gap:.45rem;max-width:66ch;margin:0;padding-inline-start:1.25rem}
