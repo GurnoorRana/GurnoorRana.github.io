@@ -1,13 +1,13 @@
-/* Apply the saved choice before the first paint. Without a choice, follow the device. */
+/* Apply the saved choice before the first paint. Default to light on every device. */
 (() => {
   const key = 'studio-spread.color-mode';
   const root = document.documentElement;
-  const system = window.matchMedia('(prefers-color-scheme: dark)');
+
   const parse = value => (value === 'dark' || value === 'light') ? value : null;
   let choice = null;
   try { choice = parse(localStorage.getItem(key)); } catch (_) { /* Storage is optional. */ }
   function apply() {
-    const dark = choice ? choice === 'dark' : system.matches;
+    const dark = choice === 'dark';
     root.dataset.theme = dark ? 'dark' : 'light';
     const meta = document.querySelector('meta[name="theme-color"]');
     if (meta) meta.content = dark ? '#181915' : '#fcf8f4';
@@ -19,7 +19,7 @@
     }
   }
   apply();
-  system.addEventListener('change', apply);
+
   window.addEventListener('storage', event => {
     if (event.key === key || event.key === null) { choice = parse(event.newValue); apply(); }
   });
