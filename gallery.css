@@ -1,0 +1,38 @@
+.open-spread{min-block-size:clamp(340px,46svh,460px);padding-block:clamp(44px,6vh,84px);display:grid;align-content:center}.open-spread .opening-line{font:620 clamp(1.3rem,1.04rem + .67vw,1.65rem)/1.22 var(--display);letter-spacing:-.025em;max-width:32ch;text-wrap:balance}.open-spread .opening-support{margin-top:.7rem;font-size:1.04rem;line-height:1.5;max-width:51ch}@media(max-width:650px){.open-spread{min-block-size:0;padding-block:38px 46px}.open-spread .nameplate{gap:20px}.open-spread .opening-line{max-width:28ch}}.open-spread .nameplate{margin-bottom:0}.gallerysec{border-top:1px solid var(--line)}.event-head{display:flex;align-items:center;justify-content:space-between;gap:1rem;margin-bottom:1.2rem}.event-head .sectionhead{margin:0}.event-controls:not([hidden]){display:flex;align-items:center;gap:.65rem}.event-controls button{min-height:44px;padding:.45rem .85rem;border:1px solid var(--line);color:var(--fg);border-radius:3px;background:transparent;font:600 .9rem var(--sans);cursor:pointer}.event-controls button:hover:not(:disabled){border-color:var(--hot);color:var(--hot)}.event-controls button:disabled{color:var(--sub);opacity:.65;cursor:default}.event-count{font-size:.86rem;font-variant-numeric:tabular-nums;color:var(--sub);white-space:nowrap}.event-gallery{display:flex;gap:clamp(14px,2vw,25px);overflow-x:auto;scroll-snap-type:x mandatory;overscroll-behavior-x:contain;scrollbar-color:var(--hot) var(--soft);padding-bottom:12px}.event-gallery:focus-visible{outline:2px solid var(--hot);outline-offset:4px}.event-slide{flex:0 0 86%;min-width:0;display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);background:var(--paper);border:1px solid var(--line);scroll-snap-align:start}.event-image{display:grid;align-items:center;background:#241e25;min-height:230px}.event-image img{width:100%;height:100%;aspect-ratio:16/10;object-fit:contain}.event-slide figcaption{align-self:center;padding:clamp(15px,2.2vw,32px);font:400 1rem/1.45 var(--sans);color:var(--fg)}.event-slide h3{font-family:Georgia,serif;font-size:clamp(1.5rem,2.6vw,2.5rem);font-weight:500;line-height:1.1;margin:.45rem 0 .55rem}.event-place,.event-credit{font-size:.85rem;color:var(--sub)}.event-slide .event-credit{margin-top:.75rem}.event-slide .smalllink{margin-top:.2rem}.event-slide:only-child{flex-basis:100%}@media(max-width:720px){.event-head{display:block}.event-controls:not([hidden]){margin-top:.75rem}.event-slide{display:flex;flex-direction:column;flex-basis:90%}.event-slide figcaption{align-self:stretch}.event-image{min-height:0;aspect-ratio:16/9}.event-image img{height:100%;min-height:0;aspect-ratio:16/9}.event-head .sectionhead{align-items:baseline}}
+.event-sub{margin-top:1.4rem}.event-sub+.event-sub{margin-top:clamp(2.2rem,6vw,5rem);padding-top:1.6rem;border-top:1px solid var(--line)}.event-sub h3{font-family:var(--display);font-size:clamp(1.5rem,2.2vw,2rem);font-weight:650}.event-sub .event-slide h4{font-family:Georgia,serif;font-weight:500;line-height:1.1;font-size:clamp(1.45rem,2.4vw,2.15rem);margin:.5rem 0 .65rem}.event-image video{display:block;width:100%;height:100%;min-width:0;min-height:0;max-height:420px;object-fit:contain;background:#211b21}.event-links{display:flex;gap:1rem;flex-wrap:wrap}.event-links a{display:inline-flex;align-items:center;min-height:44px;color:var(--hot)}.event-sub .event-image{min-width:0}.community-story{margin:1rem 0;min-height:0}.community-story .event-image{max-height:360px}.event-sub .event-head{margin-bottom:.85rem}@media(max-width:720px){.event-image video{width:100%;height:100%;aspect-ratio:16/9}.community-story .event-image{max-height:none}}
+.gameface-films{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:.5rem clamp(1rem,3vw,2rem);margin-top:1rem;scroll-margin-top:5rem}
+@media(max-width:680px){.gameface-films{grid-template-columns:minmax(0,1fr)}}
+.gameface-film{display:inline-flex;max-width:100%;align-items:center;gap:clamp(.75rem,2vw,1.2rem);padding:.55rem .35rem .55rem 0;color:var(--fg);font-family:var(--sans);text-decoration:none}.gameface-film img{width:clamp(88px,14vw,150px);height:auto;flex:none}.gameface-film small,.gameface-film strong,.gameface-film .film-watch{display:block}.gameface-film small{font-size:.84rem;color:var(--sub)}.gameface-film strong{font-size:1.04rem;line-height:1.3;margin:.12rem 0}.gameface-film .film-watch{color:var(--hot);text-decoration:underline;text-underline-offset:.16em;font-size:.9rem}.gameface-film:focus-visible{outline:2px solid var(--hot);outline-offset:4px}.gameface-film:hover .film-watch{text-decoration-thickness:2px}
+
+/* The title opens the case study; platform links have their own targets. */
+.workdeck .shelf-game-with-stores{position:relative;isolation:isolate;min-width:0}
+.shelf-game-with-stores .row-title{align-items:center;gap:.5rem;margin-top:.5rem}
+.shelf-case-link{color:inherit;text-decoration:none}
+.shelf-case-link::after{content:"";position:absolute;inset:0;z-index:1}
+.shelf-case-link:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.shelf-platforms,.shelf-store-icons{display:inline-flex;align-items:center;flex:none}
+.shelf-platforms{margin-inline-start:auto;gap:.65rem}
+.shelf-store-icons{position:relative;z-index:2;gap:2px}
+.shelf-store-icons::before{content:"";background:var(--line);width:1px;height:16px;align-self:center}
+.shelf-store-icons a{display:inline-grid;place-items:center;width:44px;height:44px;color:var(--sub);border-radius:3px;touch-action:manipulation}
+.shelf-store-icons svg{display:block;width:17px;height:18px;fill:currentColor;pointer-events:none}
+.shelf-store-icons a:hover,.shelf-store-icons a:focus-visible{color:var(--hot);background:var(--soft)}
+.shelf-store-icons a:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+.shelf-game-with-stores:has(.shelf-store-icons:hover) .cover img{transform:none}
+
+/* Release status describes the game; region belongs beside its storefronts. */
+.workdeck .shelf-game-with-stores .row-title{flex-wrap:wrap;row-gap:0}
+.workdeck .shelf-game-with-stores .shelf-title-status{display:flex;align-items:center;gap:10px}
+.workdeck .shelf-game-with-stores .live{display:inline-flex;align-items:center;gap:6px;padding:2px 7px;border-radius:3px;background:#e9f2eb;color:#286348;font:650 .82rem/1.4 var(--sans);white-space:nowrap}
+.workdeck .shelf-game-with-stores .live .dot{width:6px;height:6px;border-radius:50%;background:currentColor}
+html[data-theme="dark"] .workdeck .shelf-game-with-stores .live{background:#28392d;color:#a4d4ac}
+@media(max-width:360px){.workdeck .shelf-game-with-stores .shelf-title-status{gap:5px}.workdeck .shelf-game-with-stores .shelf-platforms{gap:4px}}
+
+.workdeck .shelf-title-status{min-width:0;max-width:100%;flex-wrap:wrap;row-gap:4px}
+.workdeck .shelf-game-with-stores .status-prereg{background:var(--soft);color:var(--hot)}
+.workdeck .shelf-game-with-stores .status-released{background:var(--wash);color:var(--fg)}
+.workdeck .shelf-platforms:has(>.shelf-store-icons:only-child) .shelf-store-icons::before{display:none}
+
+#indus-shelf .indus-name-block{min-width:0;max-width:100%}
+#indus-shelf .shelf-alias{display:block;margin:.12rem 0 .2rem;color:var(--sub);font:500 .86rem/1.35 var(--sans)}
+#indus-shelf .row-title{align-items:flex-start}

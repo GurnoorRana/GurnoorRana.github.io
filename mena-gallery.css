@@ -1,0 +1,25 @@
+.mena-hero-gallery{min-width:0;width:100%;align-self:center}
+.mena-hero-track{display:grid;grid-auto-flow:column;grid-auto-columns:100%;overflow-x:auto;overscroll-behavior-x:contain;scroll-snap-type:x mandatory;scrollbar-width:thin;scrollbar-color:var(--line) transparent}
+.mena-hero-slide{scroll-snap-align:start;min-width:0;margin:0}
+.mena-hero-slide img{display:block;width:100%;height:auto;aspect-ratio:1.92;object-fit:contain;background:#222426}
+.mena-hero-slide figcaption{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:.15rem .65rem;margin:0;padding:.6rem .1rem .35rem;font:400 .86rem/1.4 var(--sans);color:var(--sub)}
+.mena-hero-slide figcaption span{font-weight:600;color:var(--fg)}
+.mena-hero-slide figcaption a{color:var(--hot);text-underline-offset:.16em}
+.mena-gallery-controls:not([hidden]){display:flex;align-items:center;gap:.25rem;min-width:0;border-top:1px solid var(--line)}
+.mena-image-count{margin-right:auto;color:var(--sub);font:600 .84rem/1.4 var(--sans);font-variant-numeric:tabular-nums}
+.mena-gallery-controls button{appearance:none;border:0;background:transparent;color:var(--fg);cursor:pointer;font:600 .84rem/1.2 var(--sans);min-width:44px;min-height:44px;padding:0 .6rem}
+.mena-gallery-controls button[data-mena=prev],.mena-gallery-controls button[data-mena=next]{font-size:1.25rem}
+.mena-gallery-controls button:hover{background:var(--wash)}
+.mena-hero-gallery :focus-visible{outline:2px solid var(--hot);outline-offset:-2px}
+
+/* Pair the overhead and player views; keep interface text readable at phone widths. */
+.mena-case-pair{grid-column:-2/-1;display:grid;grid-template-columns:minmax(0,1fr);gap:1.25rem;margin:0}
+.ic-section:has(.mena-case-pair){row-gap:1.5rem}
+.mena-case-pair figure{margin:0;min-width:0}
+.mena-case-pair a{display:block}
+.mena-case-pair a:focus-visible{outline:2px solid var(--hot);outline-offset:3px}
+/* Match the 12v12 video's frame without trimming the screenshots. */
+.mena-case-pair img{display:block;width:100%;height:auto;aspect-ratio:1248 / 576;object-fit:contain;background:var(--wash)}
+.mena-case-pair figcaption{margin:.5rem 0 0;color:var(--sub);font:400 .88rem/1.45 var(--sans)}
+.mena-case-pair figcaption strong{color:var(--fg)}
+

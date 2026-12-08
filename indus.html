@@ -1,0 +1,118 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#f8f5ef"><meta name="description" content="Gurnoor Singh Rana’s multiplayer game design portfolio: games, design decisions and field notes from SuperGaming."><title>Indus Battle Royale | Gurnoor Rana · Studio Spread Portfolio</title><script src="theme.js"></script><link rel="stylesheet" href="base.css"><script src="interactions.js" defer></script><link rel="stylesheet" href="direction.css"><link rel="stylesheet" href="theme.css"><link rel="stylesheet" href="indus-case.css"></head><body><a class="skip" href="#main">Skip to content</a><header class="top"><div class="wrap"><div class="masthead-tools"><a href="index.html" class="brand"><span class="monogram" aria-hidden="true">GR</span>Gurnoor Rana</a><button hidden class="mode-switch" type="button" aria-label="Dark mode" aria-pressed="false"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.3A8.4 8.4 0 0 1 9.7 4a8.5 8.5 0 1 0 10.3 10.3Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button></div><nav aria-label="Portfolio"><a href="index.html#work">Work</a><a href="balance-workbench.html">Workbench</a><a href="index.html#events">Events</a><a href="index.html#experience">Experience</a></nav></div></header><main id="main" class="indus-case"><div class="wrap">
+<a class="smalllink ic-back" href="index.html#work">← Selected work</a>
+<header class="ic-hero">
+  <div class="ic-head">
+    <div class="ic-meta"><span class="ic-live">Live</span><span aria-hidden="true">·</span><span>Global</span><span aria-hidden="true">·</span><span>SuperGaming</span></div>
+    <h1 class="ic-title">Indus Battle Royale</h1><p class="ic-alias">Now known as Prime Rush</p>
+    <p class="ic-intro"><strong>Cosmium win condition — gameplay design and implementation.</strong><br>I also designed the playable first match that introduces players to Virlok and its rules.</p>
+    <p class="ic-dates">I joined the Indus team in May 2022.<br>Launched on Android and iOS on 16 October 2024.</p>
+    <div class="ic-stores"><a href="https://play.google.com/store/apps/details?id=com.indusgame.play">Google Play</a><a href="https://apps.apple.com/app/id1578906909">App Store</a><a href="https://www.indusgame.com/">Official site</a></div>
+  </div>
+  <figure class="ic-world ic-launch-art"><img src="assets/indus-race-to-the-beacon.webp" width="1200" height="675" alt="Riders on futuristic bikes overlook a valley lit by a magenta beacon." fetchpriority="high"><figcaption>Indus Battle Royale · <a href="https://www.animationxpress.com/games/indus-battle-royale-official-release-date-revealed/">Launch artwork</a> · <a href="https://www.youtube.com/watch?v=Ya4kzSI5mQw">Watch the cinematic trailer on YouTube</a></figcaption></figure>
+  <section class="ic-game-overview" id="milestones" aria-labelledby="milestones-title">
+    <h2 id="milestones-title">Game milestones</h2>
+    <div class="ic-game-overview-grid">
+      <figure class="ic-award-photo">
+        <a href="assets/indus-features/google-play-2024-indus-highlight.webp" aria-label="View the full-size Indus award graphic"><img src="assets/indus-features/google-play-2024-indus-highlight.webp" width="1200" height="673" alt="Google Play’s Best of 2024 in India: Indus Battle Royale Mobile wins Best Made in India Game."></a>
+        <figcaption><span>Google Play · 2024</span><h3>Best Made in India Game</h3><p>Google Play recognized Indus for its Indian visuals and storytelling.</p><a href="https://blog.google/intl/en-in/products/platforms/google-plays-best-apps-games-of-2024-in-india/">Google’s award announcement</a></figcaption>
+      </figure>
+      <section class="ic-press-note" id="stuff-cover" aria-labelledby="stuff-cover-title">
+        <a class="ic-cover-link" href="assets/indus-press/stuff-india-june-2023.webp" aria-label="View the full-size June 2023 Stuff India cover"><img src="assets/indus-press/stuff-india-june-2023-preview.webp" width="946" height="1280" loading="lazy" alt="June 2023 Stuff India cover with Sir-Taj beside the headline ‘Inside Indus’."></a>
+        <div><h3 id="stuff-cover-title">Indus on the cover of <cite>Stuff India</cite></h3>
+        <p>Sir-Taj appeared on the June 2023 cover for “Inside Indus,” a behind-the-scenes look at the game.</p>
+        <a class="ic-action" href="https://in.ign.com/indus-battle-royale/185881/news/indus-battle-royale-supergaming-teases-ios-version-of-battle-royale">Read IGN India’s coverage</a></div>
+      </section>
+    </div>
+    <div class="ic-game-totals">
+        <div><strong>14M+</strong><h3>Pre-registrations</h3><p>By <a href="https://gamesbeat.com/supergaming-launches-indus-battle-royale-mobile-esports-game/">launch in October 2024</a>.</p></div>
+        <div><strong>5M</strong><h3>Downloads</h3><p><a href="https://blog.google/intl/en-in/products/platforms/google-plays-best-apps-games-of-2024-in-india/">Reported by SuperGaming</a> in November 2024.</p></div>
+        <div><strong>46+</strong><h3>Post-launch updates</h3><p>Across Android and iOS.</p></div>
+        <div><strong>6</strong><h3>Battle Passes</h3><details class="ic-pass"><summary>See the passes</summary><p><b>Indus:</b> Nuclear Diwali, Winter Hunt, Justice Reborn, Year of Fire.<br><b>Prime Rush Global:</b> Cosmic Rush, Frontlines.</p></details></div>
+    </div>
+  </section>
+</header>
+<nav class="ic-jumps" aria-label="On this project page"><a href="#design-work">Design work</a><a href="#virlok-rails">Traversal rails</a><a href="#releases">Live ops</a><a href="#tools">Tools &amp; playtests</a></nav>
+<section class="ic-section" id="design-work" aria-labelledby="design-title">
+  <header><h2 class="ic-h2" id="design-title">My contribution</h2><p>I worked with art, engineering, and QA from the early playtests through launch and live updates.</p></header>
+  <div><dl class="ic-numbers"><div><dt>gameplay systems shaped</dt><dd>8+</dd></div><div><dt>post-launch updates supported</dt><dd>19+</dd></div><div><dt>community playtests supported</dt><dd>9</dd></div></dl>
+    <section class="ic-mix" id="role-mix" aria-labelledby="mix-heading">
+      <h3 id="mix-heading">How I spent my time on Indus</h3>
+      <p class="ic-mix-period"><strong>50+ months on Indus</strong> · Joined May 2022; this view covers work through June 2026.</p>
+      <div class="ic-mix-bar" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <ul class="ic-mix-key" aria-label="Areas of work, in the same order as the bar">
+        <li><a href="#game-features">Game features &amp; systems</a></li><li><a href="#releases">Live ops &amp; experimentation</a></li>
+        <li>Team leadership &amp; design review</li><li><a href="#tools">Technical design &amp; tools</a></li>
+      </ul>
+      <p class="ic-mix-note">These areas overlapped. Below are a few examples, from designing a player’s first match to deciding which fixes made a live release.</p>
+    </section>
+  </div>
+</section>
+<section class="ic-section" id="game-features" aria-labelledby="features-title">
+  <header><h2 class="ic-h2" id="features-title">Game features &amp; systems</h2><p>Selected work on how players win, learn the rules, and read a fight.</p></header>
+  <div class="ic-examples">
+    <p class="ic-example-label">A few of the systems I worked on</p>
+    <div class="ic-stories">
+      <div><h3>Cosmium: a second way to win</h3><p>Squads had <strong>2 ways to win</strong>: be the last squad standing, or secure Cosmium while rivals were still alive. Even an outnumbered squad could play for the objective instead of taking the final fight.</p></div>
+      <div><h3>A first match you can play</h3><p>I designed the playable tutorial from scratch: the drop, the first pickup, and the objective that introduces Cosmium. I also authored behavior trees for AI opponents and tuned first-match matchmaking.</p></div>
+      <div><h3>Reading the fight and the map</h3><p>I worked on damage labels and critical-hit feedback, the extended minimap, and height warnings for cliffs and buildings. I also helped fix a bright tint in performance mode and a tutorial bot that could die before its lesson was complete.</p></div>
+    </div>
+  </div>
+</section>
+<section class="ic-section" id="virlok-rails" aria-labelledby="rails-title">
+  <header><h2 class="ic-h2" id="rails-title">Riding the rails on Virlok</h2><p>I hand-placed <strong>12+&nbsp;km of rails</strong> across all 4 quadrants of Virlok, a map covering about <strong>7.5&nbsp;km²</strong>.</p><p>I wanted players to spot a rail and hop on, not just because it went where they were headed, but because it looked fun to ride.</p><p>Playtests helped me decide where players could get on, change direction, and get off. The rails shipped in update 2.7.0.</p></header>
+  <figure class="ic-media">
+    <video id="rail-video" controls muted playsinline preload="metadata" width="960" height="538" poster="assets/indus-features/virlok-rails.jpg" aria-label="Gameplay: a player rides a rail through a turn on Virlok.">
+      <source src="assets/indus-features/virlok-rails-sound.mp4" type="video/mp4">
+      <a href="assets/indus-features/virlok-rails-sound.mp4">Watch the rail ride</a>
+    </video>
+  </figure>
+</section>
+<section class="ic-section" id="releases" aria-labelledby="releases-title">
+  <header><h2 class="ic-h2" id="releases-title">Live ops &amp; experimentation</h2><p>I used live data, experiments, and staged rollouts to decide what to change next.</p></header>
+  <div class="ic-examples">
+    <p class="ic-example-label">A few of my live ops decisions</p>
+    <div class="ic-stories">
+
+    <div><h3>Launch and live updates</h3><p>I helped ship version 1.0 and contributed to at least 19 later updates. My work appears in 16 Icarus release and patch plans, including tutorial, controls, and loot changes. Those plans overlap with the live updates; they aren’t 16 additional launches.</p></div>
+    <div><h3>Getting more players into their first match</h3><p>I used Amplitude to track how many players went from login to a match. After we added Play Now to the login screen, conversion rose by <strong>6.8 percentage points</strong> on that funnel. This was a before-and-after comparison.</p></div>
+    <div><h3>A/B testing and rollout decisions</h3><p>I used A/B tests to compare onboarding changes. Release decisions were a separate question: when a performance patch fell short, I recommended holding back the full Android rollout and trying its replacement with a limited audience.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="ic-section" id="tools" aria-labelledby="tools-title">
+  <header><h2 class="ic-h2" id="tools-title">Technical design &amp; tools</h2><p>I built tools for balance decisions and coordinated the builds and servers behind our community playtests.</p></header>
+  <div class="ic-stories">
+    <div><h3>Comparing weapons before a playtest</h3><p>I built <strong>4 linked tools</strong>: a weapons database, a stat comparison view, a shot simulator, and a rating model. I used them to see how a balance change affected a weapon before putting it into a playtest. I reused the workbench on later games.</p><a class="ic-action" href="balance-workbench.html">Inside the balance workbench</a></div>
+    <div><h3>From Pune to the Inferno finals</h3><p>I helped run community tests from our first studio session in Pune through the Inferno finals, coordinating game builds, match servers, and spectator tools.</p><a class="ic-action" href="index.html#community-playtests">Explore selected playtests</a></div>
+    <div><h3>Gameface at Google Playtime</h3><p>I demonstrated an Indus input prototype at Google Playtime in Singapore in 2023.</p><a class="ic-action" href="index.html#gameface">View the Gameface event</a></div>
+  </div>
+</section>
+
+
+<div class="ic-next"><span class="small">Next project</span><br><a class="textlink" href="prime-rush-mena.html">Prime Rush MENA ↗</a></div>
+</div><script>
+(() => {
+  const video = document.getElementById('rail-video');
+  if (!('IntersectionObserver' in window)) return;
+  const motion = matchMedia('(prefers-reduced-motion: reduce)');
+  let inView = false, wasEligible = false;
+  function sync() {
+    const visible = inView && !document.hidden;
+    const eligible = visible && !motion.matches;
+    video.loop = !motion.matches;
+    if (!visible) video.pause();
+    else if (eligible && !wasEligible) {
+      video.muted = true;
+      video.play().catch(() => {}); // Native controls remain available if autoplay is blocked.
+    }
+    wasEligible = eligible;
+  }
+  new IntersectionObserver(([entry]) => {
+    inView = entry.isIntersecting && entry.intersectionRatio >= 0.45;
+    sync();
+  }, {threshold: [0, 0.45]}).observe(video);
+  document.addEventListener('visibilitychange', sync);
+  motion.addEventListener('change', () => { if (motion.matches) video.pause(); sync(); });
+})();
+</script></main><footer class="footer"><div class="wrap align"><div><h2>Gurnoor Singh Rana</h2><p class="small">Lead Game Designer · India</p></div><div class="links"><a class="textlink" href="https://www.linkedin.com/in/gurnoor-rana/">LinkedIn ↗</a><a class="textlink" href="Gurnoor-Singh-Rana-CV.pdf">Read my CV (PDF)</a></div></div></footer></body></html>

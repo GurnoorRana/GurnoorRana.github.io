@@ -1,0 +1,20 @@
+html[data-theme="dark"]{color-scheme:dark;--bg:#181915;--paper:#242620;--fg:#f4f0dc;--sub:#c1c0ac;--line:#5a5b4d;--hot:#edc878;--accent:#ffe2a2;--soft:#35372c;--wash:#303128;--chart-alt:#96cfca;}
+/* Theme only the surround, never source images, video or PDF evidence. */
+html[data-theme="dark"] .wb-workbench{--bg:inherit;--paper:inherit;--line:inherit;--ink:var(--fg);--quiet:var(--sub);--accent:var(--hot);--green:var(--chart-alt);--link:var(--sub)}
+html[data-theme="dark"] .wb-workbench .wb-source{background:var(--soft);border-color:var(--line);border-top-color:var(--hot)}
+html[data-theme="dark"] .wb-workbench .wb-source .wb-meta{color:var(--sub)}
+html[data-theme="dark"] .wb-workbench .wb-track{background:var(--soft)}
+html[data-theme="dark"] .btn:hover,html[data-theme="dark"] .toy button:hover,html[data-theme="dark"] .cp-poster:hover .cp-play-icon{color:var(--bg)}
+html[data-theme="dark"] .labcover{background:var(--wash)}
+html[data-theme="dark"] .fill{background:var(--chart-alt)}
+/* Keep appearance with the masthead, separate from the portfolio links. */
+.top .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem}
+.top .masthead-tools{display:inline-flex;align-items:center;gap:.75rem;min-width:0}
+.mode-switch{position:relative;appearance:none;display:inline-grid;place-items:center;flex:none;width:44px;height:44px;padding:0;border:0;background:transparent;color:var(--sub);cursor:pointer;touch-action:manipulation}
+.mode-switch::before{content:"";position:absolute;inset-inline-start:0;top:14px;height:16px;width:1px;background:var(--line)}
+.mode-switch:hover,.mode-switch:focus-visible{color:var(--hot);background:var(--soft)}
+.mode-switch:focus-visible{outline:2px solid var(--accent);outline-offset:2px}
+.mode-switch[hidden]{display:none}
+.mode-switch svg{width:19px;height:19px;fill:none;stroke:currentColor;stroke-linecap:round;stroke-linejoin:round;stroke-width:1.65}
+.mode-switch .sun,html[data-theme="dark"] .mode-switch .moon{display:none}html[data-theme="dark"] .mode-switch .sun{display:block}
+@media(max-width:700px){.top .wrap{display:grid;grid-template-columns:minmax(0,1fr);padding-top:2px;gap:0}.top nav{min-width:0;justify-content:space-between}.top nav a{display:inline-flex;align-items:center;min-height:44px}}
