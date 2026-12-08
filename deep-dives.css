@@ -1,0 +1,17 @@
+/* Editorial rows separate design studies from the game shelf. */
+.dd-intro{max-width:62ch;color:var(--sub);margin:-.55rem 0 1.45rem}
+.dd-shelf{border-block-start:1px solid var(--line)}
+.dd-link{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:clamp(1rem,4vw,3rem);align-items:center;padding:clamp(1rem,2.6vw,2rem) 0;border-block-end:1px solid var(--line);text-decoration:none;color:var(--fg)}
+.dd-art{margin:0;min-width:0}
+.dd-art img{display:block;width:100%;height:auto;aspect-ratio:2/1;object-fit:contain;background:var(--wash)}
+.dd-copy{min-width:0}
+.dd-copy h3{font:500 clamp(1.5rem,2.8vw,2.4rem)/1.12 Georgia,serif;letter-spacing:-.025em;margin:0 0 .35rem}
+.dd-copy small{display:block;color:var(--sub);font-size:.88rem;margin-bottom:.6rem}
+.dd-copy p{max-width:48ch;margin:0 0 .6rem;color:var(--fg)}
+.dd-action{display:inline-flex;align-items:center;min-height:44px;color:var(--hot);text-underline-offset:.18em}
+.dd-link:is(:hover,:focus-visible) .dd-action{text-decoration:underline}
+.dd-link:focus-visible{outline:2px solid var(--hot);outline-offset:4px}
+.dd-art figcaption{margin:.55rem 0 0;color:var(--sub);font-size:.9rem;max-width:56ch}
+.dd-related{display:flex;flex-wrap:wrap;gap:.3rem 1.25rem;padding-block:1rem}
+.dd-related a{display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:680px){.dd-link{grid-template-columns:minmax(0,1fr);gap:.8rem}.dd-copy h3{margin-bottom:.25rem}}

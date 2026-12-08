@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f8f5ef">
+  <meta name="description" content="Gurnoor Rana’s case study on Wingman integration, R-301 tuning, and preparing a playable Indus prototype.">
+  <title>Indus X Apex | Gurnoor Rana</title>
+  <script src="theme.js"></script>
+  <link rel="stylesheet" href="base.css">
+  <link rel="stylesheet" href="direction.css">
+  <link rel="stylesheet" href="theme.css">
+  <link rel="stylesheet" href="legends-case.css">
+  <script src="legends-gallery.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap"><div class="masthead-tools"><a href="index.html" class="brand"><span class="monogram" aria-hidden="true">GR</span>Gurnoor Rana</a><button hidden class="mode-switch" type="button" aria-label="Dark mode" aria-pressed="false"><svg class="moon" aria-hidden="true" viewBox="0 0 24 24"><path d="M20 14.3A8.4 8.4 0 0 1 9.7 4a8.5 8.5 0 1 0 10.3 10.3Z"/></svg><svg class="sun" aria-hidden="true" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3.5"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></svg></button></div><nav aria-label="Portfolio"><a href="index.html#work">Projects</a><a href="index.html#design-deep-dives" aria-current="true">Deep Dives</a><a href="index.html#events">Events</a><a href="index.html#experience">Experience</a></nav></div></header>
+<main class="legends" id="main"><div class="wrap">
+  <a class="smalllink lg-back" href="index.html#design-deep-dives">Back to Design Deep Dives</a>
+  <header class="lg-opening">
+    <div>
+      <h1>Indus X Apex</h1>
+      <p class="lg-role">I integrated the <strong>Wingman end to end</strong>, from reference capture and tuning through engine implementation and animation review. I also worked with Akshay on the <strong>R-301</strong>.</p>
+      <p class="lg-review-build">I assembled the prototype build sent to <strong>Respawn for review</strong>.</p>
+      <p class="lg-facts">Gameplay and technical design<br>SuperGaming · 2024 · Playable prototype</p>
+      <p class="lg-pod"><strong>7-person pod · 2 weeks</strong><br>Our scope for the first playable prototype covered weapons, character integration, and map development.</p>
+      <div class="lg-actions"><a class="textlink" href="#wingman">View the Wingman integration</a></div>
+    </div>
+    <div>
+      <figure><a class="lg-shot-link" href="assets/indus-apex/indus-apex-cover.webp" aria-label="Open the full-size Indus X Apex cover"><img class="lg-shot" src="assets/indus-apex/indus-apex-cover.webp" fetchpriority="high" width="1920" height="1080" alt="First-person Wingman and R-301 range tests alongside a standing Octane."></a></figure>
+    </div>
+  </header>
+  <nav class="lg-jumps" aria-label="On this page"><a href="#weapon-breakdown">Weapon breakdown</a><a href="#simulation">Simulation</a><a href="#engine-work">Engine work</a><a href="#wingman">Wingman</a><a href="#r301">Presentation</a></nav>
+
+  <section class="lg-section" id="weapon-breakdown" aria-labelledby="weapon-breakdown-title">
+    <header>
+      <h2 id="weapon-breakdown-title">Production breakdown</h2>
+      <p>What Goes into Making a Weapon in Indus</p>
+      <p>The R-301 checklist illustrates the production requirements for weapon simulation and presentation.</p>
+    </header>
+    <div class="lg-body lg-production">
+      <figure aria-labelledby="lg-production-title">
+        <div class="lg-production-map">
+          <div class="lg-production-root">
+            <div><p class="lg-production-label">Production outline</p><h3 id="lg-production-title">Wingman &amp; R-301</h3></div>
+            <p class="lg-production-count"><strong>14</strong> <span>animation entries on the R-301 checklist</span></p>
+          </div>
+          <ul class="lg-production-branches" role="list">
+            <li class="lg-production-branch lg-production-sim">
+              <h4>Simulation</h4>
+              <p>Gameplay parameters and weapon behaviour</p>
+              <ul class="lg-production-tuning" role="list"><li>Damage and range</li><li>Fire and reload timing</li><li>Recoil and spread</li></ul>
+              <a class="smalllink" href="#simulation">View the Wingman balance sheet</a>
+            </li>
+            <li class="lg-production-branch lg-production-view">
+              <h4>Presentation</h4>
+              <p>Animation, interface, and audiovisual feedback</p>
+              <div class="lg-production-animations">
+                <div>
+                  <h5>First-person animations</h5><p class="lg-production-detail">Player view · 8 entries</p>
+                  <ul class="lg-production-moves" role="list"><li>Idle</li><li>Fire</li><li>Reload</li><li>Inspect</li><li>Slide</li><li>Jump</li><li>Sprint</li><li>Walk</li></ul>
+                </div>
+                <div>
+                  <h5>Third-person animations</h5><p class="lg-production-detail">Octane · 6 entries</p>
+                  <ul class="lg-production-moves" role="list"><li>Sprint</li><li>Idle</li><li>Fire</li><li>Reload</li><li>Jump</li><li>Slide</li></ul>
+                </div>
+              </div>
+              <div class="lg-production-feedback">
+                <div><h5>UI</h5><ul role="list"><li>Crosshair</li><li>Reticle</li><li>Diegetic UI</li></ul></div>
+                <div><h5>Sound effects</h5><ul role="list"><li>Fire</li><li>Reload</li><li>Inspect</li></ul></div>
+                <div><h5>Visual effects</h5><ul role="list"><li>Muzzle FX</li></ul></div>
+              </div>
+              <a class="smalllink" href="#r301">View the R-301 presentation study</a>
+            </li>
+          </ul>
+        </div>
+      </figure>
+      <p class="lg-production-role">Integrating a weapon in the Indus engine brings together the simulation, animation, UI, audio, and visual effects shown above. As one of the prototype’s designers, I handled the <strong>Wingman’s end-to-end integration</strong> in collaboration with art, animation, and audio.</p>
+    </div>
+  </section>
+
+  <section class="lg-section" id="simulation" aria-labelledby="simulation-title">
+    <header><h2 id="simulation-title">Weapon simulation</h2><p>A shared balance sheet for the Wingman and R-301 prototypes.</p></header>
+    <div class="lg-body">
+      <p>Akshay and I used the <a class="lg-inline-link" href="balance-workbench.html">balance sheet</a> to model damage, firing cadence, reload timing, and a lot more for the Wingman and R-301. We compared shots to kill and time to kill across different target health and accuracy settings.</p>
+      <p>We compared tuning options in the sheet before testing them in the engine. The screenshot below shows the Wingman configuration.</p>
+      <figure class="lg-panel lg-sheet-figure">
+        <a class="lg-shot-link" href="assets/indus-apex/wingman-balance-sheet.png" aria-label="Open the full-size Wingman balance sheet"><img class="lg-shot lg-sheet" src="assets/indus-apex/wingman-balance-sheet.png" width="1717" height="1024" loading="lazy" alt="Wingman balance sheet with columns for weapon parameters, test scenarios, and calculated results. Values are blurred; the matrix compares time to kill across accuracy and target health."></a>
+        <figcaption><strong>Wingman simulation sheet.</strong> Tuning inputs, test conditions, and time-to-kill estimates. Configuration values are obscured.</figcaption>
+        <a class="smalllink" href="assets/indus-apex/wingman-balance-sheet.png">Open full-size sheet</a>
+      </figure>
+      <a class="smalllink lg-tool-link" href="balance-workbench.html">More about the Balance Workbench</a>
+    </div>
+  </section>
+
+  <section class="lg-section" id="engine-work" aria-labelledby="engine-work-title">
+    <header><h2 id="engine-work-title">Weapon tuning in the engine</h2><p>From balance targets to firing-range tests.</p></header>
+    <div class="lg-body">
+      <p>I used the balance targets to tune the Wingman in the Indus engine. I evaluated recoil, camera motion, and animation together, then refined the setup through firing-range tests.</p>
+      <dl class="lg-engine-metrics" aria-label="Configuration audit for one weapon">
+        <div><dt>Configuration assets</dt><dd>194</dd></div>
+        <div><dt>Configured values</dt><dd>5,246</dd></div>
+        <div><dt>References</dt><dd>839</dd></div>
+      </dl>
+      <p class="lg-engine-scope">The audit recorded <strong>6,085 values and references</strong> across gameplay and ballistics, attachments and sights, core wiring and FX, animation and motion, and audio. Gameplay and ballistics alone accounted for <strong>1,408 values</strong>.</p>
+      <div class="lg-engine-gallery" data-engine-gallery>
+        <figure aria-label="Selected engine screenshot">
+          <a class="lg-engine-open lg-shot-link" id="lg-engine-stage" href="assets/indus-apex/engine-ads-hip.webp" aria-label="Open full-size ADS and hip-fire recoil graph"><img class="lg-engine-image" loading="lazy" src="assets/indus-apex/engine-ads-hip.webp" width="2450" height="1289" alt="Visual scripting graph with separate aiming and hip-fire branches feeding one transform output."></a>
+          <figcaption class="lg-engine-caption"><span class="lg-engine-status" aria-live="polite" aria-atomic="true"><strong data-engine-current>ADS and hip-fire recoil graph</strong><span data-engine-counter>1 of 5</span></span><a class="smalllink" data-engine-full href="assets/indus-apex/engine-ads-hip.webp" aria-label="Open full-size ADS and hip-fire recoil graph">Open full size</a></figcaption>
+        </figure>
+        <div class="lg-engine-thumbs" role="group" aria-label="Choose an engine screenshot">
+          <button class="lg-engine-thumb" type="button" aria-pressed="true" aria-controls="lg-engine-stage" data-engine-src="assets/indus-apex/engine-ads-hip.webp" data-engine-title="ADS and hip-fire recoil graph" data-engine-alt="Visual scripting graph with separate aiming and hip-fire branches feeding one transform output."><img loading="lazy" src="assets/indus-apex/engine-ads-hip-thumb.webp" width="352" height="185" alt=""><span>ADS / hip fire</span></button>
+          <button class="lg-engine-thumb" type="button" aria-pressed="false" aria-controls="lg-engine-stage" data-engine-src="assets/indus-apex/engine-camera-shake.webp" data-engine-title="Camera shake graph" data-engine-alt="Visual scripting graph showing timing, camera shake, and field-of-view groups."><img loading="lazy" src="assets/indus-apex/engine-camera-shake-thumb.webp" width="248" height="220" alt=""><span>Camera shake</span></button>
+          <button class="lg-engine-thumb" type="button" aria-pressed="false" aria-controls="lg-engine-stage" data-engine-src="assets/indus-apex/engine-recoil-blend.webp" data-engine-title="Recoil blend graph" data-engine-alt="Visual scripting graph with two recoil branches that blend using aim progress."><img loading="lazy" src="assets/indus-apex/engine-recoil-blend-thumb.webp" width="352" height="152" alt=""><span>Recoil blend</span></button>
+          <button class="lg-engine-thumb" type="button" aria-pressed="false" aria-controls="lg-engine-stage" data-engine-src="assets/indus-apex/engine-curve-a.webp" data-engine-title="Curve A: X-axis recoil" data-engine-alt="Curve editor for X-axis recoil, showing two green traces, control points, and a shaded band."><img loading="lazy" src="assets/indus-apex/engine-curve-a-thumb.webp" width="352" height="202" alt=""><span>Curve A · X</span></button>
+          <button class="lg-engine-thumb" type="button" aria-pressed="false" aria-controls="lg-engine-stage" data-engine-src="assets/indus-apex/engine-curve-b.webp" data-engine-title="Curve B: Y-axis recoil" data-engine-alt="Curve editor for Y-axis recoil, showing two green traces, control points, and a shaded band."><img loading="lazy" src="assets/indus-apex/engine-curve-b-thumb.webp" width="352" height="211" alt=""><span>Curve B · Y</span></button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="lg-section" id="wingman" aria-labelledby="wingman-title">
+    <header><h2 id="wingman-title">Wingman, end to end</h2><p><strong>Feel</strong> was the priority. The goal was to reproduce the reference weapon’s firing rhythm and handling in the Indus engine.</p></header>
+    <div class="lg-body">
+      <p>I recorded high-frame-rate footage to study firing cadence, reload timing, and return to aim. I applied the resulting tuning targets in the Indus engine and tested the weapon in the firing range. I worked with art, animation, and audio to align presentation with the reference.</p>
+      <ol class="lg-process" aria-label="Wingman design process">
+        <li><small>01</small><h3>Capture</h3><p>Reference footage for shot and reload timing.</p></li>
+        <li><small>02</small><h3>Tune</h3><p>Define tuning targets for weapon behaviour.</p></li>
+        <li><small>03</small><h3>Integrate</h3><p>Apply the weapon asset and settings in the Indus engine.</p></li>
+        <li><small>04</small><h3>Review</h3><p>Evaluate handling, framing, and feedback during play.</p></li>
+      </ol>
+      <figure class="lg-panel"><video class="lg-video" controls playsinline muted preload="none" width="1120" height="630" aria-label="Play early handgun integration footage" src="assets/indus-apex/early-handgun.mp4" poster="assets/indus-apex/wingman-hero.webp"></video><figcaption><strong>Early <span class="lg-keep">in-engine</span> test.</strong> First-person aiming, firing and handling. This capture uses the existing handgun HUD slot.</figcaption></figure>
+      <div class="lg-stills">
+        <figure><a class="lg-shot-link" href="assets/indus-apex/wingman-ready.webp" aria-label="Open full-size Handgun in its ready pose at the right of the screen"><img loading="lazy" class="lg-shot" src="assets/indus-apex/wingman-ready.webp" width="1120" height="630" alt="Handgun in its ready pose at the right of the screen"></a><figcaption>Ready pose</figcaption></figure>
+        <figure><a class="lg-shot-link" href="assets/indus-apex/wingman-aim.webp" aria-label="Open full-size The handgun centred on the range while aiming down sights"><img loading="lazy" class="lg-shot" src="assets/indus-apex/wingman-aim.webp" width="1120" height="630" alt="The handgun centred on the range while aiming down sights"></a><figcaption>Sight picture</figcaption></figure>
+        <figure><a class="lg-shot-link" href="assets/indus-apex/wingman-action.webp" aria-label="Open full-size The handgun and support hand during a handling animation"><img loading="lazy" class="lg-shot" src="assets/indus-apex/wingman-action.webp" width="1120" height="630" alt="The handgun and support hand during a handling animation"></a><figcaption>Handling pass</figcaption></figure>
+      </div>
+    </div>
+  </section>
+
+  <section class="lg-section" id="r301" aria-labelledby="r301-title">
+    <header><h2 id="r301-title">Weapon presentation</h2><p>R-301 recoil, sight feedback, and the on-weapon ammunition display.</p></header>
+    <div class="lg-body">
+      <p>For the R-301, we tuned gameplay recoil separately from the visible kick through the sights. We prioritised reticle legibility on mobile during firing.</p>
+      <ul class="lg-levers">
+        <li><h3>Gameplay recoil</h3><p>Match the reference recoil pattern more closely while considering how it would affect recoil control.</p></li>
+        <li><h3>Visual feedback</h3><p>Increase visible kick when firing while aiming down sights, while preserving reticle legibility on mobile.</p></li>
+      </ul>
+      <figure class="lg-panel"><video class="lg-video" controls playsinline muted preload="none" width="1120" height="630" aria-label="Play the revised R-301 ammo display test" src="assets/indus-apex/rifle-range.mp4" poster="assets/indus-apex/rifle-display.webp"></video></figure>
+      <div class="lg-pair">
+        <figure><a class="lg-shot-link" href="assets/indus-apex/rifle-menu.webp" aria-label="Open full-size R-301 weapons menu view"><img loading="lazy" class="lg-shot" src="assets/indus-apex/rifle-menu.webp" width="1508" height="844" alt="R-301 Carbine in the weapons menu, with category tabs, weapon stat labels, and the model carousel visible"></a><figcaption>R-301 in the weapons menu. Stat values and build details masked.</figcaption></figure>
+        <figure><a class="lg-shot-link" href="assets/indus-apex/rifle-display.webp" aria-label="Open full-size R-301 viewed through its sights with a cyan ammunition count on the weapon"><img loading="lazy" class="lg-shot" src="assets/indus-apex/rifle-display.webp" width="1920" height="1080" alt="R-301 sight picture with the on-weapon ammunition display, compass and touch controls visible"></a><figcaption>On-weapon ammunition display and the firing-range HUD</figcaption></figure>
+      </div>
+      <p class="lg-panel">For the shared proof of concept, I evaluated colour options and legibility for the on-weapon text.</p>
+    </div>
+  </section>
+
+  <div class="lg-outro"><a class="smalllink" href="index.html#design-deep-dives">Back to Design Deep Dives</a><a class="smalllink" href="indus.html">Read the Indus Battle Royale case study</a></div>
+</div></main>
+<footer class="footer"><div class="wrap align"><div><h2>Gurnoor Singh Rana</h2><p class="small">Lead Game Designer · India</p></div><div class="links"><a class="textlink" href="https://www.linkedin.com/in/gurnoor-rana/">LinkedIn ↗</a><a class="textlink" href="Gurnoor-Singh-Rana-CV.pdf">Read my CV (PDF)</a></div></div></footer>
+</body>
+</html>
